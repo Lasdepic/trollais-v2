@@ -1,11 +1,9 @@
 {
-  "app": {
-    "title": "My tasks",
-    "welcome": "Welcome"
-  },
-  "menu": {
+  "common": {
+    "title": "Trollais",
+    "welcome": "Welcome to Trollais, your task manager",
     "home": "Home",
     "tasks": "My tasks",
-    "settings": "Settings"
+    "myTabs": "Boards"
   }
 }

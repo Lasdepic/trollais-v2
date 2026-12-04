@@ -1,11 +1,9 @@
 {
-  "app": {
-    "title": "Mes tâches",
-    "welcome": "Bienvenue"
-  },
-  "menu": {
+  "common": {
+    "title": "Trollais",
+    "welcome": "Bienvenue sur Trollais, votre gestionnaire de tâches",
     "home": "Accueil",
     "tasks": "Mes tâches",
-    "settings": "Paramètres"
+    "myTabs": "Tableaux"
   }
 }
