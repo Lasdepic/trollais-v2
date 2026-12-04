@@ -1,18 +1,14 @@
 <template>
-  <div class="app-background">
-    <h1>{{ t('app.title')}}</h1>
-  </div>
+  <Header />
+  <RouterView />
 </template>
 
 <script setup lang="ts">
 import { useI18n } from 'vue-i18n'
+import Header from "@/component/Header/Header.vue";
+import { RouterView } from 'vue-router'
 const { t } = useI18n()
 </script>
 
 <style scoped>
-.app-background {
-  min-height: 100vh;
-  width: 100%;
-  margin: 0;
-}
 </style>

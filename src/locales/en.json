@@ -1,0 +1,9 @@
+{
+  "common": {
+    "title": "Trollais",
+    "welcome": "Welcome to Trollais, your task manager",
+    "home": "Home",
+    "tasks": "My tasks",
+    "myTabs": "Boards"
+  }
+}

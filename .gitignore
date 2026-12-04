@@ -37,3 +37,12 @@ __screenshots__/
 
 # Vite
 *.timestamp-*-*.mjs
+
+# Variables d'environnement
+.env
+.env.*
+!.env.example
+
+# Fichiers système Windows
+Thumbs.db
+Desktop.ini
