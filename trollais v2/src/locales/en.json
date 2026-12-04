@@ -1,0 +1,11 @@
+{
+  "app": {
+    "title": "My tasks",
+    "welcome": "Welcome"
+  },
+  "menu": {
+    "home": "Home",
+    "tasks": "My tasks",
+    "settings": "Settings"
+  }
+}

@@ -11,8 +11,10 @@
     "type-check": "vue-tsc --build"
   },
   "dependencies": {
+    "i18n": "^0.15.4",
     "naive-ui": "^2.45.3",
-    "vue": "^3.5.42"
+    "vue": "^3.5.42",
+    "vue-i18n": "^11.4.25"
   },
   "devDependencies": {
     "@tsconfig/node24": "^24.0.5",
